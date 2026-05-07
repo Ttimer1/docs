@@ -1,0 +1,97 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Builder8 docs",
+  "description": "Bouw je eigen website door simpelweg te chatten met AI. Hier vind je alles wat je nodig hebt om met Builder8 aan de slag te gaan.",
+  "colors": {
+    "primary": "#3B82F6",
+    "light": "#60A5FA",
+    "dark": "#1E3A5F"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "languages": [
+      {
+        "language": "nl",
+        "default": true,
+        "groups": [
+          {
+            "group": "Aan de slag",
+            "pages": [
+              "index",
+              "aan-de-slag/eerste-website",
+              "aan-de-slag/account",
+              "aan-de-slag/faq"
+            ]
+          },
+          {
+            "group": "Prompten & itereren",
+            "pages": [
+              "prompten/index"
+            ]
+          },
+          {
+            "group": "Het werkblad",
+            "pages": [
+              "werkblad/index"
+            ]
+          },
+          {
+            "group": "Preview & exporteren",
+            "pages": [
+              "preview/index"
+            ]
+          },
+          {
+            "group": "Credits & abonnementen",
+            "pages": [
+              "credits/index",
+              "credits/wat-is-een-credit",
+              "credits/tier-vergelijking"
+            ]
+          },
+          {
+            "group": "Probleemoplossing",
+            "pages": [
+              "probleemoplossing/index"
+            ]
+          },
+          {
+            "group": "Referentie & support",
+            "pages": [
+              "referentie/index"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Naar Builder8",
+        "href": "https://builder8.aiaid.nl"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Begin gratis",
+      "href": "https://builder8.aiaid.nl/?showAuth=true&mode=signup"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude"
+    ]
+  },
+  "footer": {
+    "socials": {}
+  }
+}

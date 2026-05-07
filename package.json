@@ -1,0 +1,14 @@
+{
+  "name": "builder8-docs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "User documentation for Builder8 — hosted by Mintlify at docs.builder8.aiaid.nl",
+  "scripts": {
+    "dev": "mint dev",
+    "links": "mint broken-links",
+    "upgrade": "mint update"
+  },
+  "devDependencies": {
+    "mint": "latest"
+  }
+}

@@ -1,0 +1,16 @@
+# Mintlify automatically ignores: .git, .github, .claude, .agents, .idea,
+# node_modules, README.md, LICENSE.md, CHANGELOG.md, CONTRIBUTING.md
+
+# Drafts
+drafts/
+*.draft.mdx
+
+# Original starter reference content — kept on disk for reference but
+# excluded from the deployed site. Delete when no longer useful.
+essentials/
+agent-ready/
+ai-tools/
+api-reference/
+snippets/
+development.mdx
+quickstart.mdx
